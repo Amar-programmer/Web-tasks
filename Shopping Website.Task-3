@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEasy - Online Shopping</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: #6c3fc5;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            font-size: 26px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        /* Search Bar */
+        .search {
+            text-align: center;
+            padding: 25px;
+            background: white;
+        }
+
+        .search input {
+            width: 60%;
+            padding: 12px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        .search button {
+            padding: 12px 20px;
+            background: #6c3fc5;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Banner */
+        .banner {
+            text-align: center;
+            padding: 80px 20px;
+            color: white;
+            background: linear-gradient(
+                rgba(0,0,0,0.5),
+                rgba(0,0,0,0.5)
+            ), url("https://images.unsplash.com/photo-1441986300917-64674bd600d8");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .banner h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            font-size: 19px;
+        }
+
+        /* Categories */
+        section {
+            padding: 45px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #6c3fc5;
+            margin-bottom: 25px;
+        }
+
+        .category-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .category {
+            background: white;
+            padding: 20px 35px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #ddd;
+            font-weight: bold;
+        }
+
+        /* Products */
+        .product-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .product {
+            background: white;
+            width: 230px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+            transition: 0.3s;
+        }
+
+        .product:hover {
+            transform: translateY(-5px);
+        }
+
+        .product img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .product h3 {
+            margin: 12px 0;
+        }
+
+        .price {
+            color: #6c3fc5;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .product button {
+            background: #6c3fc5;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .product button:hover {
+            background: #45258c;
+        }
+
+        /* About */
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        /* Contact */
+        .contact {
+            background: #eee8fa;
+        }
+
+        .contact p {
+            margin: 12px;
+        }
+
+        /* Footer */
+        footer {
+            background: #29212f;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Responsive */
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            .banner h1 {
+                font-size: 30px;
+            }
+
+            .search input {
+                width: 65%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>ShopEasy</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#products">Products</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Search -->
+    <div class="search">
+        <input type="text" placeholder="Search your favourite products...">
+        <button>Search</button>
+    </div>
+
+    <!-- Home Banner -->
+    <section class="banner" id="home">
+        <h1>Welcome to ShopEasy!</h1>
+        <p>Discover Amazing Products at Great Prices.</p>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories">
+        <h2>Shop By Categories</h2>
+
+        <div class="category-container">
+            <div class="category">👕 Fashion</div>
+            <div class="category">📱 Electronics</div>
+            <div class="category">👟 Footwear</div>
+            <div class="category">⌚ Accessories</div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products">
+        <h2>Featured Products</h2>
+
+        <div class="product-container">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+                     alt="Wrist Watch">
+                <h3>Stylish Watch</h3>
+                <p class="price">₹999</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff"
+                     alt="Sports Shoes">
+                <h3>Sports Shoes</h3>
+                <p class="price">₹1499</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+                     alt="Headphones">
+                <h3>Headphones</h3>
+                <p class="price">₹799</p>
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab"
+                     alt="T-shirt">
+                <h3>Casual T-Shirt</h3>
+                <p class="price">₹499</p>
+                <button>Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About ShopEasy</h2>
+
+        <p>
+            ShopEasy is an online shopping platform where
+            customers can explore different products.
+            We provide a simple and user-friendly shopping
+            interface with various product categories,
+            attractive designs and affordable prices.
+        </p>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Email: shopeasy@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Location: Vijayawada, Andhra Pradesh</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ShopEasy. All Rights Reserved.</p>
+        <p>Designed Using HTML5 and CSS3.</p>
+    </footer>
+
+</body>
+</html>
