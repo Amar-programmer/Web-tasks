@@ -1,0 +1,375 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PowerFit Fitness Studio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+        }
+
+        /* Header */
+        header {
+            background: #171717;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            color: #ff6b00;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff6b00;
+        }
+
+        /* Home Section */
+        .home {
+            height: 450px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+
+            background:
+            linear-gradient(rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)),
+            url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        .home h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ff6b00;
+            color: white;
+            padding: 13px 25px;
+            margin-top: 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: #d95700;
+        }
+
+        /* Common Sections */
+        section {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #ff6b00;
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        /* About */
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.8;
+        }
+
+        /* Programs */
+        .program-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .program {
+            background: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .program h3 {
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        .program p {
+            line-height: 1.6;
+        }
+
+        /* Trainers */
+        .trainer-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .trainer {
+            background: white;
+            width: 250px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .trainer img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .trainer h3 {
+            margin-top: 12px;
+        }
+
+        /* Membership */
+        .membership {
+            background: #222;
+            color: white;
+        }
+
+        .membership h2 {
+            color: #ff6b00;
+        }
+
+        .plans {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .plan {
+            background: white;
+            color: #222;
+            padding: 25px;
+            width: 230px;
+            border-radius: 10px;
+        }
+
+        .plan h3 {
+            color: #ff6b00;
+            margin-bottom: 15px;
+        }
+
+        .plan p {
+            margin: 12px;
+        }
+
+        /* Contact */
+        .contact {
+            background: #eeeeee;
+        }
+
+        .contact p {
+            margin: 12px;
+        }
+
+        /* Footer */
+        footer {
+            background: #171717;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+
+            .home h1 {
+                font-size: 30px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h2>POWERFIT STUDIO</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#programs">Programs</a>
+            <a href="#trainers">Trainers</a>
+            <a href="#membership">Membership</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+        <div>
+            <h1>WELCOME TO POWERFIT</h1>
+
+            <p>Build Healthy Habits. Stay Active. Feel Strong.</p>
+
+            <a href="#programs" class="btn">Explore Programs</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About Our Fitness Studio</h2>
+
+        <p>
+            PowerFit Fitness Studio is a modern fitness center
+            designed to support healthy and active lifestyles.
+            We provide a friendly environment, professional
+            trainers and different fitness programs.
+            Our goal is to help members develop healthy habits
+            and enjoy regular physical activity.
+        </p>
+    </section>
+
+    <!-- Programs -->
+    <section id="programs">
+        <h2>Our Fitness Programs</h2>
+
+        <div class="program-container">
+
+            <div class="program">
+                <h3>🏋 Gym Training</h3>
+                <p>Guided strength and fitness training sessions.</p>
+            </div>
+
+            <div class="program">
+                <h3>🧘 Yoga Classes</h3>
+                <p>Yoga sessions focused on relaxation and flexibility.</p>
+            </div>
+
+            <div class="program">
+                <h3>💃 Zumba Classes</h3>
+                <p>Fun dance-based group fitness sessions.</p>
+            </div>
+
+            <div class="program">
+                <h3>🚴 Cardio Training</h3>
+                <p>Cardio activities for overall fitness and stamina.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Trainers -->
+    <section id="trainers">
+        <h2>Our Professional Trainers</h2>
+
+        <div class="trainer-container">
+
+            <div class="trainer">
+                <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc"
+                     alt="Fitness trainer">
+                <h3>Alex Johnson</h3>
+                <p>Gym Trainer</p>
+            </div>
+
+            <div class="trainer">
+                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b"
+                     alt="Fitness coach">
+                <h3>Sarah Williams</h3>
+                <p>Fitness Coach</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Membership -->
+    <section class="membership" id="membership">
+        <h2>Membership Plans</h2>
+
+        <div class="plans">
+
+            <div class="plan">
+                <h3>Basic Plan</h3>
+                <p>₹999 / Month</p>
+                <p>Gym Access</p>
+                <p>Basic Training</p>
+                <a href="#contact" class="btn">Join Now</a>
+            </div>
+
+            <div class="plan">
+                <h3>Standard Plan</h3>
+                <p>₹1499 / Month</p>
+                <p>Gym + Yoga</p>
+                <p>Group Classes</p>
+                <a href="#contact" class="btn">Join Now</a>
+            </div>
+
+            <div class="plan">
+                <h3>Premium Plan</h3>
+                <p>₹1999 / Month</p>
+                <p>All Programs</p>
+                <p>Personal Guidance</p>
+                <a href="#contact" class="btn">Join Now</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Email: powerfit@gmail.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Location: Vijayawada, Andhra Pradesh</p>
+        <p>Opening Hours: 6 AM - 9 PM</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 PowerFit Fitness Studio.</p>
+        <p>Designed Using HTML5 and CSS3.</p>
+    </footer>
+
+</body>
+</html>
